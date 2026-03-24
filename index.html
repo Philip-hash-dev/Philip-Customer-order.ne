@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Form</title>
+</head>
+
+<body>
+<h2>Customer Order Form</h2>
+<form>
+<fieldset>
+<legend>Customer Personal Information</legend>
+<label>First Name:</label>
+<input type="text" name="fname" required><br><br>
+<label>Last Name:</label>
+<input type="text" name="lname" required><br><br>
+<label>Password:</label>
+<input type="password" name="password" required>
+</fieldset>
+<br>
+
+<fieldset>
+<legend>Contact Information</legend>
+<label>Email:</label>
+<input type="email" name="email" required><br><br>
+<label>Phone:</label>
+<input type="tel" name="phone" required><br><br>
+<label>Address:</label>
+<input type="text" name="address">
+</fieldset>
+<br>
+
+<fieldset>
+<legend>Product Selection</legend>
+<label>Select Product:</label>
+<select name="product" required>
+<option value="">Choose Product</option>
+<option>Laptop</option>
+<option>Smartphone</option>
+<option>Tablet</option>
+<option>Headphones</option>
+<option>Earpods</option>
+</select>
+<br><br>
+
+<label>Quantity:</label>
+<input type="number" name="quantity" min="1" required>
+</fieldset>
+<br>
+
+<fieldset>
+<legend>Delivery Details</legend>
+<label>Delivery Address:</label>
+<input type="text" name="delivery" required><br><br>
+<label>Delivery Date:</label>
+<input type="date" name="date">
+</fieldset>
+<br>
+
+<fieldset>
+<legend>Payment Preferences</legend>
+<input type="radio" name="payment" value="mpesa" required> M-Pesa<br>
+<input type="radio" name="payment" value="paypal"> PayPal<br>
+<input type="radio" name="payment" value="bank"> Online Banking<br>
+<input type="radio" name="payment" value="bank">Airtel Money<br>
+<input type="radio" name="payment" value="bank">Cryptocurrency (Bitcoin)<br>
+<input type="radio" name="payment" value="mpesa" required>Bank Transfer<br>
+<input type="radio" name="payment" value="mpesa" required>MasterCard<br>
+</fieldset>
+<br>
+
+<input type="submit" value="Place Order">
+</form>
+<footer>
+</footer>
+</body>
+</html>
